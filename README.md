@@ -34,7 +34,6 @@ trustworthy intelligent systems.
 - Sponsor: Mobarakeh Steel Company (MSC)
 - Institution: University of Isfahan
 - Duration: 2023–2026
-- Total Project Funding: IRR 352,000,000
 - Selection: Competitive annual evaluation
 - Status: Successfully Completed
   
