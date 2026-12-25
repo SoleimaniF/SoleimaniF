@@ -24,15 +24,19 @@ trustworthy intelligent systems.
 - M.Sc. in E-Commerce — University of Isfahan
 - B.Sc. in Information Technology
 
-## 🏆 Honors & Awards
+## 🏆 Honors, Awards & Research Funding
 
-- **Best Paper Award (2026)**
-  Journal of Computing and Security (JCS)
-  Awarded by the Iranian Society of Cryptology (ISC).
+### Best Paper Award (2026)
+- Journal of Computing and Security (JCS)
+- Iranian Society of Cryptology (ISC)
 
-  Paper: "Mitigating Review and Rating Fraud in
-  E-Commerce Platforms: A Blockchain-Based
-  Reputation System with AI-Driven Review Validation"
+### Competitive Master's Thesis Research Grant
+- Sponsor: Mobarakeh Steel Company (MSC)
+- Institution: University of Isfahan
+- Duration: 2023–2026
+- Total Project Funding: IRR 352,000,000
+- Selection: Competitive annual evaluation
+- Status: Successfully Completed
   
 ## 💻 Technical Skills
 
