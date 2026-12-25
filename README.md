@@ -4,12 +4,12 @@ I am an AI & Python Developer and Machine Learning Researcher focused on trustwo
 **AI & Python Developer | Machine Learning Researcher**  
 M.Sc. in E-Commerce (University of Isfahan) · Focused on trustworthy AI, NLP, and learning from heterogeneous data.
 
-##📫 Connect: 
-Email:[Email]([fateme_soleimani@eng.ui.ac.ir )]
+📫 Connect
+Email: fateme_soleimani@eng.ui.ac.ir
 
-LinkedIn:[LinkedIn]([https://www.linkedin.com/in/fatemeh-soleimani-175012433/ )]
+LinkedIn: linkedin.com/in/fatemeh-soleimani-175012433
 
-Google Scholar:[Google Scholar][(https://scholar.google.com/citations?hl=en&user=AoVZuf0AAAAJ)]
+Google Scholar: Google Scholar Profile
 
 ## 🔬 Research Interests
 
