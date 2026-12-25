@@ -4,7 +4,6 @@
 
 I am an AI & Python Developer and Machine Learning Researcher focused on trustworthy AI, NLP, and learning from heterogeneous, multi-source data. Currently building and exploring intelligent systems at the intersection of machine learning and decentralized technologies.
 
----
 
 ## 🔬 Research Interests
 
@@ -21,7 +20,7 @@ I am an AI & Python Developer and Machine Learning Researcher focused on trustwo
 
 ## 📚 Featured Research & Projects
 
-- **AI-Driven Blockchain Reputation System** — Designed and implemented a blockchain-based reputation system with AI-driven review validation to mitigate review and rating fraud in e-commerce platforms. ([Paper](https://jcomsec.ui.ac.ir/article_29381.html))
+- **AI-Driven Blockchain Reputation System** — Designed and implemented a blockchain-based reputation system with AI-driven review validation to mitigate review and rating fraud in e-commerce platforms. 
 - **AI for Mineral Exploration** — Developed machine learning classification approaches for mineral exploration using heterogeneous geological, geochemical, geophysical, and imaging data.
 
 ## 🏆 Honors, Awards & Research Funding
