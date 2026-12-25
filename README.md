@@ -24,6 +24,16 @@ trustworthy intelligent systems.
 - M.Sc. in E-Commerce — University of Isfahan
 - B.Sc. in Information Technology
 
+## 🏆 Honors & Awards
+
+- **Best Paper Award (2026)**
+  Journal of Computing and Security (JCS)
+  Awarded by the Iranian Society of Cryptology (ISC).
+
+  Paper: "Mitigating Review and Rating Fraud in
+  E-Commerce Platforms: A Blockchain-Based
+  Reputation System with AI-Driven Review Validation"
+  
 ## 💻 Technical Skills
 
 - Programming: Python
@@ -55,19 +65,3 @@ geochemical, geophysical, and imaging data.
 - Sentiment Analysis
 - Machine Learning Model Evaluation
 
-## 🏆 Research Achievement
-
-First author of an award-winning research paper on
-AI-driven review validation and blockchain-based
-reputation systems.
-
-## 🌱 Currently Exploring
-
-- Explainable and Reliable Machine Learning
-- Representation Learning
-- Causal Machine Learning
-- AI for Scientific Applications
-
-## 📫 Connect with Me
-
-Open to research collaborations and PhD opportunities.
