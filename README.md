@@ -34,7 +34,4 @@ Paper · DOI: 10.22108/jcs.2025.143363.1154
 - **Data Science:** Data Analysis, Model Evaluation, Synthetic Data Generation (SDV)
 - **Web3:** Blockchain & Smart Contracts
 
-## 📫 Connect:
--fateme_soleimani@eng.ui.ac.ir ·
--LinkedIn · 
--Google Scholar
+## 📫 Connect: fatemeh_soleimani@eng.ui.ac.ir ·LinkedIn · Google Scholar
