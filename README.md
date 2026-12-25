@@ -1,70 +1,39 @@
+# Hi, I'm Fatemeh Soleimani 👋
+I am an AI & Python Developer and Machine Learning Researcher focused on trustworthy AI, NLP, and learning from heterogeneous, multi-source data. Currently building and exploring intelligent systems at the intersection of machine learning and decentralized technologies.
+**AI & Python Developer | Machine Learning Researcher**  
+M.Sc. in E-Commerce (University of Isfahan) · Focused on trustworthy AI, NLP, and learning from heterogeneous data.
 
-# Hi, I'm Fateme Soleimani 👋
-
-### AI & Python Developer | Machine Learning Researcher
-
-I hold a Master's degree in E-Commerce and a Bachelor's
-degree in Information Technology.
-
-My research interests lie at the intersection of artificial
-intelligence, machine learning, data science, and
-trustworthy intelligent systems.
+##📫 Connect: 
+Email:fateme_soleimani@eng.ui.ac.ir 
+LinkedIn:https://www.linkedin.com/in/fatemeh-soleimani-175012433/ 
+Google Scholar:https://scholar.google.com/citations?hl=en&user=AoVZuf0AAAAJ
 
 ## 🔬 Research Interests
 
-- Machine Learning and Deep Learning
+- Machine Learning & Deep Learning
 - Natural Language Processing (NLP)
-- Trustworthy and Explainable AI
-- Data Science
-- Blockchain and Decentralized Systems
-- Learning from Heterogeneous and Multi-source Data
+- Trustworthy & Explainable AI
+- Learning from Heterogeneous & Multi-source Data
+- Blockchain & Decentralized Systems
 
-## 🎓 Education
+## 📚 Featured Research & Projects
 
-- M.Sc. in E-Commerce — University of Isfahan
-- B.Sc. in Information Technology
+- **AI-Driven Blockchain Reputation System — Designed and implemented a blockchain-based reputation system with AI-driven review validation to mitigate review and rating fraud in e-commerce platforms. 
+- **AI for Mineral Exploration — Developed ML classification pipelines for mineral exploration using heterogeneous geological, geochemical, geophysical, and imaging data. 
 
 ## 🏆 Honors, Awards & Research Funding
 
-### Best Paper Award (2026)
-- Journal of Computing and Security (JCS)
-- Iranian Society of Cryptology (ISC)
+- **Best Paper Award (2026)** — *Journal of Computing and Security (JCS)*, Iranian Society of Cryptology (ISC) · [Paper Link](https://example.com)
+- **Competitive Master's Thesis Research Grant (2023–2026)** — Sponsored by Mobarakeh Steel Company (MSC) at the University of Isfahan *(Selected via annual evaluation; successfully completed)*
 
-### Competitive Master's Thesis Research Grant
-- Sponsor: Mobarakeh Steel Company (MSC)
-- Institution: University of Isfahan
-- Duration: 2023–2026
-- Selection: Competitive annual evaluation
-- Status: Successfully Completed
-  
 ## 💻 Technical Skills
 
-- Programming: Python
-- Machine Learning and Deep Learning
-- PyTorch
-- NLP: LSTM, RoBERTa, TF-IDF
-- Synthetic Data Generation: SDV
-- API Development: FastAPI
-- Blockchain and Smart Contracts
-- Data Analysis and Model Evaluation
+- **Programming & Backend:** Python, FastAPI
+- **ML / DL & NLP:** PyTorch, LSTM, RoBERTa, TF-IDF
+- **Data Science:** Data Analysis, Model Evaluation, Synthetic Data Generation (SDV)
+- **Web3:** Blockchain & Smart Contracts
 
-## 📚 Research & Projects
+## 🎓 Education
 
-### AI-Driven Blockchain Reputation System
-
-Designed and implemented a blockchain-based reputation
-system with AI-driven review validation to mitigate
-review and rating fraud in e-commerce platforms.
-
-### AI for Mineral Exploration
-
-Developed machine learning classification approaches
-for mineral exploration using heterogeneous geological,
-geochemical, geophysical, and imaging data.
-
-### Other Projects
-
-- Recommender Systems
-- Sentiment Analysis
-- Machine Learning Model Evaluation
-
+- **M.Sc. in E-Commerce** — University of Isfahan
+- **B.Sc. in Information Technology** —
