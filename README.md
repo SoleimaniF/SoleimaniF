@@ -19,7 +19,8 @@ M.Sc. in E-Commerce (University of Isfahan) · Focused on trustworthy AI, NLP, a
 
 ## 🏆 Honors, Awards & Research Funding
 
-- **Best Paper Award (2026)** — *Journal of Computing and Security (JCS)*, Iranian Society of Cryptology (ISC) · [Paper Link]([https://example.com](https://jcomsec.ui.ac.ir/article_29381.html))
+- **Best Paper Award (2026)** — *Journal of Computing and Security (JCS)*, Iranian Society of Cryptology (ISC) ·Mitigating Review and Rating Fraud in E-Commerce Platforms: A Blockchain-Based Reputation System with AI-Driven Review-Vol. 12, Issue 1, pp. 35–56.
+Paper · DOI: 10.22108/jcs.2025.143363.1154
 - **Competitive Master's Thesis Research Grant (2023–2026)** — Sponsored by Mobarakeh Steel Company (MSC) at the University of Isfahan *(Selected via annual evaluation; successfully completed)*
 
 ## 💻 Technical Skills
@@ -32,4 +33,4 @@ M.Sc. in E-Commerce (University of Isfahan) · Focused on trustworthy AI, NLP, a
 ## 🎓 Education
 
 - **M.Sc. in E-Commerce** — University of Isfahan
-- **B.Sc. in Information Technology** —
+- **B.Sc. in Information Technology** — University of Applied Science and Technology (UAST)
