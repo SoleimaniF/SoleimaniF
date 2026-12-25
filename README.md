@@ -3,6 +3,11 @@
 
 I am an AI & Python Developer and Machine Learning Researcher focused on trustworthy AI, NLP, and learning from heterogeneous, multi-source data. Currently building and exploring intelligent systems at the intersection of machine learning and decentralized technologies.
 
+## 🎓 Education
+
+- **M.Sc. in E-Commerce** — University of Isfahan
+- **B.Sc. in Information Technology** — University of Applied Science and Technology (UAST)
+
 ## 🔬 Research Interests
 
 - Machine Learning & Deep Learning
@@ -29,7 +34,7 @@ Paper · DOI: 10.22108/jcs.2025.143363.1154
 - **Data Science:** Data Analysis, Model Evaluation, Synthetic Data Generation (SDV)
 - **Web3:** Blockchain & Smart Contracts
 
-## 🎓 Education
-
-- **M.Sc. in E-Commerce** — University of Isfahan
-- **B.Sc. in Information Technology** — University of Applied Science and Technology (UAST)
+## 📫 Connect:
+-fateme_soleimani@eng.ui.ac.ir ·
+-LinkedIn · 
+-Google Scholar
