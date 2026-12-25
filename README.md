@@ -1,12 +1,15 @@
 # Hi, I'm Fatemeh Soleimani 👋
 I am an AI & Python Developer and Machine Learning Researcher focused on trustworthy AI, NLP, and learning from heterogeneous, multi-source data. Currently building and exploring intelligent systems at the intersection of machine learning and decentralized technologies.
+
 **AI & Python Developer | Machine Learning Researcher**  
 M.Sc. in E-Commerce (University of Isfahan) · Focused on trustworthy AI, NLP, and learning from heterogeneous data.
 
 ##📫 Connect: 
-Email:fateme_soleimani@eng.ui.ac.ir 
-LinkedIn:https://www.linkedin.com/in/fatemeh-soleimani-175012433/ 
-Google Scholar:https://scholar.google.com/citations?hl=en&user=AoVZuf0AAAAJ
+Email:[Email]([fateme_soleimani@eng.ui.ac.ir )]
+
+LinkedIn:[LinkedIn]([https://www.linkedin.com/in/fatemeh-soleimani-175012433/ )]
+
+Google Scholar:[Google Scholar][(https://scholar.google.com/citations?hl=en&user=AoVZuf0AAAAJ)]
 
 ## 🔬 Research Interests
 
@@ -23,7 +26,7 @@ Google Scholar:https://scholar.google.com/citations?hl=en&user=AoVZuf0AAAAJ
 
 ## 🏆 Honors, Awards & Research Funding
 
-- **Best Paper Award (2026)** — *Journal of Computing and Security (JCS)*, Iranian Society of Cryptology (ISC) · [Paper Link](https://example.com)
+- **Best Paper Award (2026)** — *Journal of Computing and Security (JCS)*, Iranian Society of Cryptology (ISC) · [Paper Link]([https://example.com](https://jcomsec.ui.ac.ir/article_29381.html))
 - **Competitive Master's Thesis Research Grant (2023–2026)** — Sponsored by Mobarakeh Steel Company (MSC) at the University of Isfahan *(Selected via annual evaluation; successfully completed)*
 
 ## 💻 Technical Skills
