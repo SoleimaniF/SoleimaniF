@@ -13,8 +13,8 @@ I am an AI & Python Developer and Machine Learning Researcher focused on trustwo
 
 ## 📚 Featured Research & Projects
 
-- AI-Driven Blockchain Reputation System — Designed and implemented a blockchain-based reputation system with AI-driven review validation to mitigate review and rating fraud in e-commerce platforms. 
-- AI for Mineral Exploration — Developed ML classification pipelines for mineral exploration using heterogeneous geological, geochemical, geophysical, and imaging data. 
+- **AI-Driven Blockchain Reputation System** — Designed and implemented a blockchain-based reputation system with AI-driven review validation to mitigate review and rating fraud in e-commerce platforms. 
+- **AI for Mineral Exploration** — Developed ML classification pipelines for mineral exploration using heterogeneous geological, geochemical, geophysical, and imaging data. 
 
 ## 🏆 Honors, Awards & Research Funding
 
